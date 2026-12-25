@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./banner.webp" alt="DEVDK - Software Developer" width="100%">
+</p>
+
 ### Hey, Derick here 👋
 
 ---
@@ -7,8 +11,6 @@ I'm a software engineering student at UNISATC, building websites and games. I li
 🌱 I'm currently learning <img src="https://img.shields.io/badge/-Unity-000000?style=flat&logo=unity&logoColor=white"> game development.
 
 📚 I want to learn <img src="https://img.shields.io/badge/-Unreal%20Engine-0E1128?style=flat&logo=unrealengine&logoColor=white"> and <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white"> next.
-
-![Profile views](https://gpvc.arturio.dev/devdk01)  <img src="https://img.shields.io/github/followers/devdk01?label=Follow" />
 
 ---
 
@@ -34,22 +36,14 @@ I'm a software engineering student at UNISATC, building websites and games. I li
 
 ---
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=devdk01&show_icons=true&hide_border=true)
-
----
-
 ### Find me around the web 🌍
 
-[<img align="left" alt="Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />](https://www.instagram.com/derick_dalmolin/)
-[<img align="left" alt="Discord" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/discord.svg" />](https://discord.gg/luarcity)
-[<img align="left" alt="Luar City" width="22px" src="https://raw.githubusercontent.com/iconic/open-iconic/master/svg/globe.svg" />](https://luarcity.xyz)
-
-<br/>
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/derick_dalmolin/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/luarcity)
+[![Luar City](https://img.shields.io/badge/Luar%20City-2C2D72?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luarcity.xyz)
 
 ---
 
 Let's connect 👨‍💻 and build something great together. 😁
 
 **Check out my repositories, and don't forget to leave a star.** 👇
-
-:star: From [devdk01](https://github.com/devdk01)
