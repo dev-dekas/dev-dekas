@@ -2,48 +2,63 @@
   <img src="./banner.webp" alt="DEVDK - Software Developer" width="100%">
 </p>
 
-### Hey, Derick here 👋
+<h2 align="center">Hey, Derick here 🫡</h2>
+
+<p align="center">
+  Software engineering student at UNISATC, building websites and games.<br>
+  I like turning ideas into products people actually use. 🚀
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/dev-dekas?label=Followers&style=for-the-badge&color=5271FF" alt="Followers">
+</p>
 
 ---
 
-I'm a software engineering student at UNISATC, building websites and games. I like turning ideas into products people actually use. :rocket:
+### 🧠 Right now
 
-🌱 I'm currently learning <img src="https://img.shields.io/badge/-Unity-000000?style=flat&logo=unity&logoColor=white"> game development.
-
-📚 I want to learn <img src="https://img.shields.io/badge/-Unreal%20Engine-0E1128?style=flat&logo=unrealengine&logoColor=white"> and <img src="https://img.shields.io/badge/-C++-00599C?style=flat&logo=cplusplus&logoColor=white"> next.
-
----
-
-### Projects
-
-- **Luar City**: a FiveM roleplay city I'm building. [luarcity.xyz](https://luarcity.xyz)
-- **4MCUP**: a wagered tournament server I previously worked on.
-- **4MPVP**: a PvP server with multiple game modes that I previously worked on.
+- 🕹️ Learning **Unity** game development
+- 🎯 Next up: **Unreal Engine** and **C++**
 
 ---
 
-### Tech & Tools
+### 🔥 Projects
 
-<img src="https://img.shields.io/badge/-PHP-777BB4?style=flat&logo=php&logoColor=white">
-<img src="https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white">
-<img src="https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white">
-<img src="https://img.shields.io/badge/-JavaScript-eed718?style=flat&logo=javascript&logoColor=ffffff">
-<img src="https://img.shields.io/badge/-Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white">
-<img src="https://img.shields.io/badge/-Unity-000000?style=flat&logo=unity&logoColor=white">
-<img src="https://img.shields.io/badge/-Lua-2C2D72?style=flat&logo=lua&logoColor=white">
-<img src="https://img.shields.io/badge/-C%23-239120?style=flat&logo=csharp&logoColor=white">
-<img src="https://img.shields.io/badge/-Git-F1502F?style=flat&logo=git&logoColor=FFFFFF">
+| Project | About | Status |
+|---|---|---|
+| 🌙 **[Luar City](https://luarcity.xyz)** | FiveM roleplay city | 🏗️ Building |
+| 🏆 **4MCUP** | Wagered tournament server | 📦 Previous |
+| ⚔️ **4MPVP** | PvP server with multiple game modes | 📦 Previous |
 
 ---
 
-### Find me around the web 🌍
+### 🛠️ Tech & Tools
 
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/derick_dalmolin/)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/luarcity)
-[![Luar City](https://img.shields.io/badge/Luar%20City-2C2D72?style=for-the-badge&logo=googlechrome&logoColor=white)](https://luarcity.xyz)
+<p>
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css&logoColor=white" alt="CSS3">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
+  <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" alt="Lua">
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#">
+  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+</p>
 
 ---
 
-Let's connect 👨‍💻 and build something great together. 😁
+### 🌐 Find me
 
-**Check out my repositories, and don't forget to leave a star.** 👇
+<p>
+  <a href="https://www.instagram.com/derick_dalmolin/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
+  <a href="https://discord.gg/luarcity"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+  <a href="https://luarcity.xyz"><img src="https://img.shields.io/badge/Luar_City-2C2D72?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Luar City"></a>
+</p>
+
+---
+
+<p align="center">
+  🤝 Let's connect and build something great together.<br>
+  ⭐ Check out my repositories and drop a star!
+</p>
